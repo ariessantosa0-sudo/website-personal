@@ -1,0 +1,5 @@
+{
+  "name": "ARSAI - Generator Soal & Kisi-kisi",
+  "description": "Aplikasi cerdas untuk membuat paket soal, kisi-kisi, kunci jawaban, dan rubrik penilaian secara otomatis untuk berbagai jenis evaluasi sekolah (UH, PSAS, PSAT, dll).",
+  "requestFramePermissions": []
+}
